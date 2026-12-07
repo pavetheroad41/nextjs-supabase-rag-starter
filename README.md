@@ -2,6 +2,8 @@
 
 A minimal RAG (retrieval-augmented generation) app. It answers questions from your own Markdown files, streams the answer and shows which documents it used. Runs for free: the models run locally with Ollama, and the database is on Supabase's free plan. No AI API key needed.
 
+**Step-by-step tutorial:** [Build a "chat with your docs" assistant with Next.js, Supabase pgvector and Ollama](https://dev.to/rizqihamid41/build-a-chat-with-your-docs-assistant-with-nextjs-supabase-pgvector-and-ollama-i4i)
+
 ![Asking questions about the sample docs: cited answers, and "I don't know" when the docs don't cover it](assets/rag-demo.gif)
 
 **Stack:** Next.js (App Router) · Supabase Postgres + pgvector · Ollama (`nomic-embed-text` + `llama3.2:3b`). Gemini is a built-in alternative.
