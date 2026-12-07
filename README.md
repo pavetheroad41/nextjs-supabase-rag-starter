@@ -2,6 +2,8 @@
 
 A minimal RAG (retrieval-augmented generation) app. It answers questions from your own Markdown files, streams the answer and shows which documents it used. Runs for free: the models run locally with Ollama, and the database is on Supabase's free plan. No AI API key needed.
 
+![Asking questions about the sample docs: cited answers, and "I don't know" when the docs don't cover it](assets/rag-demo.gif)
+
 **Stack:** Next.js (App Router) · Supabase Postgres + pgvector · Ollama (`nomic-embed-text` + `llama3.2:3b`). Gemini is a built-in alternative.
 
 ## How it works
